@@ -1,0 +1,454 @@
+{
+  "brands": {
+    "nudie": {
+      "namn": "Nudie",
+      "aliases": [
+        "nudie jeans co",
+        "nudie jeans",
+        "nudie"
+      ],
+      "queries": [
+        "nudie jeans"
+      ],
+      "kanaler": [
+        {
+          "namn": "nudie-jeans",
+          "typer": [
+            "jeans"
+          ],
+          "max": 500,
+          "strikt": true
+        }
+      ]
+    },
+    "ralph-lauren": {
+      "namn": "Ralph Lauren",
+      "aliases": [
+        "polo by ralph lauren",
+        "polo ralph lauren",
+        "ralph lauren"
+      ],
+      "queries": [
+        "ralph lauren"
+      ],
+      "kanaler": [
+        {
+          "namn": "ralph-lauren",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 400
+        }
+      ]
+    },
+    "dondup": {
+      "namn": "Dondup",
+      "aliases": [
+        "dondup",
+        "don dup"
+      ],
+      "queries": [
+        "dondup jeans",
+        "dondup hoodie",
+        "dondup t-shirt"
+      ],
+      "kanaler": [
+        {
+          "namn": "dondup-jeans",
+          "typer": [
+            "jeans"
+          ],
+          "max": 600
+        },
+        {
+          "namn": "dondup",
+          "typer": [
+            "tröja",
+            "tshirt"
+          ],
+          "max": 600
+        }
+      ]
+    },
+    "sonrisa": {
+      "namn": "Sonrisa",
+      "aliases": [
+        "sonrisa"
+      ],
+      "queries": [
+        "sonrisa skjorta",
+        "sonrisa"
+      ],
+      "kanaler": [
+        {
+          "namn": "sonrisa-skjortor",
+          "typer": [
+            "skjorta"
+          ],
+          "max": 700
+        }
+      ]
+    },
+    "hollister": {
+      "namn": "Hollister",
+      "aliases": [
+        "hollister co",
+        "hollister"
+      ],
+      "queries": [
+        "hollister"
+      ],
+      "kanaler": [
+        {
+          "namn": "hollister",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 600
+        }
+      ]
+    },
+    "abercrombie": {
+      "namn": "Abercrombie & Fitch",
+      "aliases": [
+        "abercrombie and fitch",
+        "abercrombie fitch",
+        "abercrombie"
+      ],
+      "queries": [
+        "abercrombie"
+      ],
+      "kanaler": [
+        {
+          "namn": "abercrombie",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 600
+        }
+      ]
+    },
+    "superdry": {
+      "namn": "Superdry",
+      "aliases": [
+        "superdry"
+      ],
+      "queries": [
+        "superdry"
+      ],
+      "kanaler": [
+        {
+          "namn": "superdry",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 600
+        }
+      ]
+    },
+    "jacob-cohen": {
+      "namn": "Jacob Cohen",
+      "aliases": [
+        "jacob cohën",
+        "jacob cohen",
+        "jacobcohen"
+      ],
+      "queries": [
+        "jacob cohen jeans"
+      ],
+      "kanaler": [
+        {
+          "namn": "jacob-cohen-jeans",
+          "typer": [
+            "jeans"
+          ],
+          "max": 1000
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "morris": {
+      "namn": "Morris",
+      "aliases": [
+        "morris"
+      ],
+      "queries": [
+        "morris"
+      ],
+      "kanaler": [
+        {
+          "namn": "morris",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 700
+        }
+      ]
+    },
+    "valentino": {
+      "namn": "Valentino",
+      "aliases": [
+        "valentino"
+      ],
+      "queries": [
+        "valentino skor",
+        "valentino sneakers"
+      ],
+      "kanaler": [
+        {
+          "namn": "valentino-skor",
+          "typer": [
+            "skor"
+          ],
+          "max": 1000
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "philippe-model": {
+      "namn": "Philippe Model",
+      "aliases": [
+        "philippe model",
+        "phillipe model",
+        "philipe model"
+      ],
+      "queries": [
+        "philippe model",
+        "philippe model sneakers"
+      ],
+      "kanaler": [
+        {
+          "namn": "philippe-model-skor",
+          "typer": [
+            "skor"
+          ],
+          "max": 1000
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "golden-goose": {
+      "namn": "Golden Goose",
+      "aliases": [
+        "golden goose",
+        "ggdb"
+      ],
+      "queries": [
+        "golden goose",
+        "golden goose sneakers"
+      ],
+      "kanaler": [
+        {
+          "namn": "golden-goose-skor",
+          "typer": [
+            "skor"
+          ],
+          "max": 1000
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "lanvin": {
+      "namn": "Lanvin",
+      "aliases": [
+        "lanvin"
+      ],
+      "queries": [
+        "lanvin skor",
+        "lanvin sneakers"
+      ],
+      "kanaler": [
+        {
+          "namn": "lanvin-skor",
+          "typer": [
+            "skor"
+          ],
+          "max": 1000
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "loro-piana": {
+      "namn": "Loro Piana",
+      "aliases": [
+        "loro piana",
+        "loropiana"
+      ],
+      "queries": [
+        "loro piana"
+      ],
+      "kanaler": [
+        {
+          "namn": "loro-piana",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 800
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "brunello-cucinelli": {
+      "namn": "Brunello Cucinelli",
+      "aliases": [
+        "brunello cucinelli",
+        "cucinelli"
+      ],
+      "queries": [
+        "brunello cucinelli"
+      ],
+      "kanaler": [
+        {
+          "namn": "brunello-cucinelli",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 800
+        }
+      ],
+      "aekthetsvarning": true
+    },
+    "barbour": {
+      "namn": "Barbour",
+      "aliases": [
+        "barbour"
+      ],
+      "queries": [
+        "barbour"
+      ],
+      "kanaler": [
+        {
+          "namn": "barbour",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 700
+        }
+      ]
+    },
+    "j-lindeberg": {
+      "namn": "J.Lindeberg",
+      "aliases": [
+        "j lindeberg",
+        "jlindeberg"
+      ],
+      "queries": [
+        "j lindeberg"
+      ],
+      "kanaler": [
+        {
+          "namn": "j-lindeberg",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 800
+        }
+      ]
+    },
+    "replay": {
+      "namn": "Replay",
+      "aliases": [
+        "replay"
+      ],
+      "queries": [
+        "replay jeans"
+      ],
+      "kanaler": [
+        {
+          "namn": "replay-jeans",
+          "typer": [
+            "jeans"
+          ],
+          "max": 500
+        }
+      ]
+    },
+    "colmar": {
+      "namn": "Colmar",
+      "aliases": [
+        "colmar"
+      ],
+      "queries": [
+        "colmar jacka",
+        "colmar jacket"
+      ],
+      "kanaler": [
+        {
+          "namn": "colmar-jackor",
+          "typer": [
+            "jacka"
+          ],
+          "max": 400
+        }
+      ]
+    },
+    "massimo-dutti": {
+      "namn": "Massimo Dutti",
+      "aliases": [
+        "massimo dutti"
+      ],
+      "queries": [
+        "massimo dutti"
+      ],
+      "kanaler": [
+        {
+          "namn": "massimo-dutti",
+          "typer": [
+            "tröja",
+            "tshirt",
+            "skjorta",
+            "polo",
+            "jacka",
+            "väst"
+          ],
+          "max": 700
+        }
+      ]
+    }
+  }
+}
