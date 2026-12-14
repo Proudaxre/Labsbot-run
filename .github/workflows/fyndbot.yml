@@ -1,0 +1,62 @@
+name: FyndBot
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fyndbot-scan
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Hämta senaste filerna
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Installera Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installera paket
+        run: pip install -r requirements.txt
+
+      - name: Kör FyndBot
+        run: python -u bot.py
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          SERVER_ID: ${{ secrets.SERVER_ID || '0' }}
+
+      - name: Spara annonsminnet
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in seen_items.json state.json; do
+            if [ -f "$f" ]; then git add -f "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Inget nytt att spara."
+            exit 0
+          fi
+          git commit -m "Uppdatera annonsminnet"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              echo "Annonsminnet sparades."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "Kunde inte spara annonsminnet."
+          exit 1
